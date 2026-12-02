@@ -1,32 +1,8 @@
 {
   "mmae-containersystem": {
-    "latest": "1.2.0",
+    "latest": "1.1.0",
     "download": "keymaster account",
     "releases": [
-      {
-        "version": "1.2.0",
-        "changelog": [
-          "Pre-check for item limit and weight",
-          "Partial opening - leftovers stay in the container",
-          "Progress bar with cancel",
-          "Optional tool requirement, job and location lock",
-          "Discord webhook log and config validation on start",
-          "Multilingual (EN/DE), example config and items.sql"
-        ],
-        "files": [
-          "client/main.lua",
-          "server/main.lua",
-          "config.lua",
-          "config.example.en.lua",
-          "config.example.de.lua",
-          "shared/locale.lua",
-          "items.sql",
-          "fxmanifest.lua"
-        ],
-        "removed": [
-          "server/mainold.lua"
-        ]
-      },
       {
         "version": "1.1.0",
         "changelog": [
@@ -47,9 +23,6 @@
           "items.sql",
           "fxmanifest.lua"
         ],
-        "removed": [
-          "server/mainold.lua"
-        ]
       },
       {
         "version": "1.0.0",
